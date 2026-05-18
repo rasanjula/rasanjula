@@ -9,11 +9,11 @@ I enjoy building scalable backend systems, mobile applications, and solving real
 
 ## 🚀 About Me
 
-- 🔭 Currently working on Android & Backend projects
-- 🌱 Learning Kotlin, Node.js, TypeScript, Azure, Database Design
-- 👨‍💻 Interested in Mobile Development, Backend Architecture, Cloud Computing
-- 🤝 Love teamwork and clean architecture (MVVM, REST APIs)
-- 📍 Based in Finland
+-  Currently working on Android & Backend projects
+-  Learning Kotlin, Node.js, TypeScript, Azure, Database Design
+-  Interested in Mobile Development, Backend Architecture, Cloud Computing
+-  Love teamwork and clean architecture (MVVM, REST APIs)
+-  Based in Finland
 
 ---
 
