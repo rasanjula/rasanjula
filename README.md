@@ -47,14 +47,12 @@ Backend API with Node.js + TypeScript + Azure Database.
 ---
 
 
+## 📊 GitHub Activity
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rasanjula&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rasanjula&layout=compact&theme=github_dark)
-
----
+- Building backend APIs with Node.js and TypeScript
+- Working with Azure Database and deployment
+- Developing Android apps using Kotlin and MVVM
+- Learning clean architecture, REST APIs, and database design
 
 ---
 
