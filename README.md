@@ -48,7 +48,13 @@ Backend API with Node.js + TypeScript + Azure Database.
 
 ## 📊 GitHub Stats
 
-(Add GitHub stats here)
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rasanjula&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rasanjula&layout=compact&theme=github_dark)
+
+---
 
 ---
 
