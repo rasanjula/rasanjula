@@ -46,7 +46,6 @@ Backend API with Node.js + TypeScript + Azure Database.
 
 ---
 
-## 📊 GitHub Stats
 
 ## 📊 GitHub Stats
 
